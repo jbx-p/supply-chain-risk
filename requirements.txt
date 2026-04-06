@@ -1,0 +1,25 @@
+# Data & Processing
+pandas
+numpy
+requests
+beautifulsoup4
+lxml
+
+# Database
+sqlalchemy
+sqlite
+
+# ML/NLP
+scikit-learn
+nltk
+vaderSentiment
+
+# Viz
+matplotlib
+seaborn
+plotly
+
+# Dev
+jupyter
+black
+flake8
